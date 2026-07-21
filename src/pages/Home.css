@@ -1,0 +1,547 @@
+/* Hero Section */
+.hero-section {
+  position: relative;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  margin-top: 0;
+  margin-bottom: 60px;
+  padding: 80px 0;
+  width: 100%;
+  background-image: linear-gradient(90deg, rgba(248, 250, 252, 0.98) 42%, rgba(248, 250, 252, 0.75) 65%, rgba(248, 250, 252, 0.1) 100%), url('../assets/solar_villa_hero.png');
+  background-size: cover;
+  background-position: center right;
+  overflow: hidden;
+  transition: background-image var(--transition-normal);
+}
+
+:root:not(.light-mode) .hero-section {
+  background-image: linear-gradient(90deg, rgba(9, 13, 22, 0.98) 42%, rgba(9, 13, 22, 0.75) 65%, rgba(9, 13, 22, 0.1) 100%), url('../assets/solar_villa_hero.png');
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  max-width: 580px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  color: var(--accent-solar);
+  padding: 8px 16px;
+  border-radius: var(--radius-lg);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.hero-badge .badge-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.hero-bullets li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.bullet-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--accent-green);
+  flex-shrink: 0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* Background image setup contains the full solar villa concept directly in the background */
+
+/* Metrics Section */
+.metrics-section {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  padding: 40px 0;
+  width: 100%;
+}
+
+.metrics-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.metric-card h2 {
+  font-size: 38px;
+  color: var(--accent-solar);
+  margin-bottom: 6px;
+}
+
+.metric-card p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Solutions Section */
+.solutions-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 60px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.section-header p {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.solution-card {
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.solution-icon-wrapper {
+  background: var(--border-light);
+  border: 1px solid var(--border-color);
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.solution-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.solution-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.solution-card p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.solar-color {
+  color: var(--accent-solar);
+}
+
+.cyan-color {
+  color: var(--accent-cyan);
+}
+
+.green-color {
+  color: var(--accent-green);
+}
+
+/* Estimator Section */
+.estimator-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+}
+
+.estimator-container {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  padding: 60px;
+}
+
+.estimator-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.estimator-left h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.estimator-desc {
+  color: var(--text-secondary);
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.slider-group {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.slider-val {
+  color: var(--accent-solar);
+}
+
+.range-input {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--border-light);
+  border: 1px solid var(--border-color);
+  height: 8px;
+  border-radius: var(--radius-sm);
+  outline: none;
+}
+
+.range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-solar), #d97706);
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.4);
+  transition: transform 0.1s;
+}
+
+.range-input::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.estimator-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 15px;
+}
+
+.note-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--accent-cyan);
+}
+
+/* Estimator Right Output Panel */
+.estimator-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(9, 13, 22, 0.4);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 40px;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.result-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.result-value {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.result-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.totals-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 24px 30px;
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+
+.totals-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.totals-value {
+  font-size: 32px;
+  margin-top: 4px;
+}
+
+.totals-btn {
+  padding: 12px 24px;
+}
+
+.btn-icon {
+  width: 16px;
+  height: 16px;
+  transition: transform var(--transition-fast);
+}
+
+.btn:hover .btn-icon {
+  transform: translateX(4px);
+}
+
+/* Testimonials */
+.testimonials-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.testimonial-card {
+  padding: 40px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.testimonial-loc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.testimonial-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-green);
+  background: rgba(16, 185, 129, 0.1);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.testimonial-quote {
+  font-size: 15px;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 24px;
+  color: var(--text-secondary);
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+}
+
+.star-icon {
+  width: 16px;
+  height: 16px;
+  fill: var(--accent-solar);
+  color: var(--accent-solar);
+}
+
+/* Call to Action Section */
+.cta-banner {
+  padding-bottom: 100px;
+}
+
+.cta-content {
+  padding: 80px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, rgba(15, 21, 36, 0.8) 0%, rgba(245, 158, 11, 0.05) 100%);
+  border-color: rgba(245, 158, 11, 0.15);
+}
+
+.cta-content h2 {
+  font-size: 38px;
+}
+
+.cta-content p {
+  color: var(--text-secondary);
+  font-size: 16px;
+  max-width: 500px;
+  margin-bottom: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .hero-section {
+    padding: 60px 0;
+    min-height: 500px;
+    background-image: linear-gradient(180deg, rgba(248, 250, 252, 0.96) 55%, rgba(248, 250, 252, 0.8) 85%, rgba(248, 250, 252, 0.4) 100%), url('../assets/solar_villa_hero.png');
+    background-position: center center;
+    justify-content: center;
+  }
+  
+  :root:not(.light-mode) .hero-section {
+    background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.98) 55%, rgba(9, 13, 22, 0.8) 85%, rgba(9, 13, 22, 0.4) 100%), url('../assets/solar_villa_hero.png');
+  }
+  
+  .hero-content {
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+  }
+  
+  .hero-bullets {
+    align-items: center;
+  }
+  
+  .solutions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .estimator-container {
+    grid-template-columns: 1fr;
+    padding: 40px;
+    gap: 40px;
+  }
+  
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .metrics-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .hero-content h1 {
+    font-size: 40px;
+  }
+  
+  .cta-content {
+    padding: 40px;
+  }
+  
+  .cta-content h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .solutions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .results-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .totals-box {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  
+  .totals-btn {
+    width: 100%;
+  }
+  
+  .metrics-container {
+    grid-template-columns: 1fr;
+  }
+}
